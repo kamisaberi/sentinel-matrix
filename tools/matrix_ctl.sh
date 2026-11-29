@@ -29,7 +29,7 @@ case "$CMD" in
         echo "============================================================"
         echo "   SENTINEL-MATRIX DIGITAL TWIN MESH (10.240.0.0/24)        "
         echo "============================================================"
-        docker ps --filter "network=matrix-net" --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}" 2>/dev/null || docker compose ps
+        docker ps --filter "name=matrix-" --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}" 2>/dev/null || docker compose ps
         ;;
     sync-pcaps)
         make sync-hub-pcaps
