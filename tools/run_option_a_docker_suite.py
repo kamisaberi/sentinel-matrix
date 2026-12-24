@@ -8,21 +8,22 @@
 # Boots each scenario sequentially on its isolated subnet via scenario_engine.py,
 # validates matrix-nexus health + live edge registrations using the scenario's
 # isolated host REST port (default 19443), executes authentic in-container /
-# host CLI / HTTP hardening probes, optionally triggers verified CTest suites,
-# prints every check verbatim (including early startup errors), logs a JSON
-# ledger, and tears down cleanly.
+# host CLI / raw HTTP CWE-22 hardening probes, optionally triggers verified
+# CTest suites, prints every check verbatim, logs a JSON ledger, and tears down.
 # ==============================================================================
 
 from __future__ import annotations
 
 import argparse
 import hashlib
+import http.client
 import json
 import subprocess
 import sys
 import tempfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -158,6 +159,23 @@ def _http_get(nexus_base: str, path: str, timeout: float = 2.0) -> tuple[int, st
         return exc.code, body
     except Exception as exc:
         return 0, str(exc)
+
+
+def _raw_http_get(nexus_base: str, raw_path: str, timeout: float = 2.0) -> tuple[int, str]:
+    parsed = urllib.parse.urlparse(nexus_base)
+    host = parsed.hostname or "127.0.0.1"
+    port = parsed.port or DEFAULT_NEXUS_REST_PORT
+    conn = http.client.HTTPConnection(host, port, timeout=timeout)
+    try:
+        conn.putrequest("GET", raw_path, skip_accept_encoding=True)
+        conn.endheaders()
+        resp = conn.getresponse()
+        body = resp.read().decode("utf-8", errors="replace")
+        return resp.status, body
+    except Exception as exc:
+        return 0, str(exc)
+    finally:
+        conn.close()
 
 
 def _wait_for_nexus_and_nodes(nexus_base: str, timeout_sec: int) -> tuple[bool, int, str]:
@@ -306,15 +324,24 @@ def _run_profile_probes(
     elif profile == "offline_trism_secdebt":
         mdl = _docker_exec(edge1, ["test", "-s", "/etc/sentinel/models/prompt_injection_model.onnx"])
         checks.append(_check("trism_model_ro_mounted", "PASS" if mdl["rc"] == 0 else "FAIL", "705M offline model.onnx mounted :ro inside edge-01", mdl))
-        code, body = _http_get(nexus_base, "/../../../etc/passwd", timeout=2.0)
-        safe_trav = code in (400, 403, 404) and "root:x:0:0" not in body
-        checks.append(
-            _check(
-                "nexus_path_traversal_blocked",
-                "PASS" if safe_trav else "FAIL",
-                f"HTTP status={code} (expected 400/403/404 without passwd leakage)",
+
+        traversal_vectors = [
+            ("raw_dotdot", "/../../../etc/passwd"),
+            ("pct_encoded", "/%2e%2e/%2e%2e/%2e%2e/etc/passwd"),
+            ("double_encoded", "/%252e%252e/%252e%252e/%252e%252e/etc/passwd"),
+            ("double_slash", "//etc/passwd"),
+        ]
+        for label, vec in traversal_vectors:
+            code, body = _raw_http_get(nexus_base, vec, timeout=2.0)
+            safe = code in (400, 403, 404) and "root:x:0:0" not in body
+            checks.append(
+                _check(
+                    f"nexus_cwe22_{label}",
+                    "PASS" if safe else "FAIL",
+                    f"GET {vec} -> HTTP {code} (passwd_leak={'root:x:0:0' in body})",
+                )
             )
-        )
+
         pspawn = _docker_exec("matrix-nexus", ["grep", "-a", "-q", "posix_spawnp", "/usr/local/bin/sentinel-nexus"])
         checks.append(
             _check(
