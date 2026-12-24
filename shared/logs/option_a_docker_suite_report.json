@@ -1,0 +1,168 @@
+{
+  "suite": "sentinel-matrix-option-a-docker-79-90",
+  "timestamp_utc": "2026-12-24T09:03:24Z",
+  "summary": {
+    "total": 12,
+    "pass": 0,
+    "fail": 0,
+    "dry_run": 12
+  },
+  "results": [
+    {
+      "slug": "79_hvdc_converter_station_grid_guard",
+      "profile": "ics_century",
+      "maturity_tier": "L2+RK4",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "80_leo_cislunar_relay_constellation",
+      "profile": "ccsds_century",
+      "maturity_tier": "L2+RK4",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "81_sovereign_ixp_5g_core_backbone",
+      "profile": "net_century_xdp",
+      "maturity_tier": "L2+RK4",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "82_autonomous_port_gantry_agv_fleet",
+      "profile": "motion_century",
+      "maturity_tier": "L2+RK4",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "83_semiconductor_euv_fab_wafer_inspect",
+      "profile": "vision_century",
+      "maturity_tier": "L2+RK4",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "84_intercontinental_multi_utility_grid",
+      "profile": "all_five_cart_veto",
+      "maturity_tier": "L2+RK4",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "85_geothermal_microgrid_fault_storm",
+      "profile": "frontier_f1_f14",
+      "maturity_tier": "L2",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "86_telecom_ransom_worm_active_honeynet",
+      "profile": "vaccine_deception",
+      "maturity_tier": "L2",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "87_lng_liquefaction_compressor_safety",
+      "profile": "p02_cbf_envelope",
+      "maturity_tier": "L2",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "88_central_bank_pqc_settlement_mesh",
+      "profile": "p04_pqc_nexus",
+      "maturity_tier": "L2",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "89_grid_blackstart_shamir_key_vault",
+      "profile": "p45_shamir_slab",
+      "maturity_tier": "L2",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    },
+    {
+      "slug": "90_pharma_cleanroom_ai_copilot_soc",
+      "profile": "offline_trism_secdebt",
+      "maturity_tier": "L2/L3",
+      "status": "DRY_RUN",
+      "checks": [
+        {
+          "name": "dry_run",
+          "status": "SKIP",
+          "detail": "dry-run requested; containers not launched"
+        }
+      ]
+    }
+  ]
+}
