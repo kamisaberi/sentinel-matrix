@@ -1,244 +1,84 @@
 {
   "suite": "sentinel-matrix-option-a-docker-79-90",
-  "timestamp_utc": "2026-12-24T09:16:45Z",
+  "timestamp_utc": "2026-12-24T09:31:17Z",
   "summary": {
-    "total": 12,
-    "pass": 0,
-    "fail": 12,
+    "total": 3,
+    "pass": 1,
+    "fail": 2,
     "dry_run": 0
   },
   "results": [
-    {
-      "slug": "79_hvdc_converter_station_grid_guard",
-      "profile": "ics_century",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2+RK4",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1199.85,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 79_hvdc_converter_station_grid_guard                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/79_hvdc_converter_station_grid_guard/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/79_hvdc_converter_station_grid_guard/docker-compose.79_hvdc_converter_station_grid_guard.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": " start\n Container matrix-edge-03-79_hvdc_converter_station_grid_guard not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-79_hvdc_converter_station_grid_guard not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-79_hvdc_converter_station_grid_guard not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-79_hvdc_converter_station_grid_guard not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 79_hvdc_converter_station_grid_guard",
-          "rc": 0,
-          "elapsed_ms": 10449.24,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_79_hvdc_converter_station_grid_guard...\n\u001b[1;32m[+] Scenario '79_hvdc_converter_station_grid_guard' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "80_leo_cislunar_relay_constellation",
-      "profile": "ccsds_century",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2+RK4",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1213.53,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 80_leo_cislunar_relay_constellation                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/80_leo_cislunar_relay_constellation/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/80_leo_cislunar_relay_constellation/docker-compose.80_leo_cislunar_relay_constellation.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "d to start\n Container matrix-edge-03-80_leo_cislunar_relay_constellation not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-80_leo_cislunar_relay_constellation not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-80_leo_cislunar_relay_constellation not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-80_leo_cislunar_relay_constellation not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 80_leo_cislunar_relay_constellation",
-          "rc": 0,
-          "elapsed_ms": 10391.2,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_80_leo_cislunar_relay_constellation...\n\u001b[1;32m[+] Scenario '80_leo_cislunar_relay_constellation' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "81_sovereign_ixp_5g_core_backbone",
-      "profile": "net_century_xdp",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2+RK4",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1153.04,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 81_sovereign_ixp_5g_core_backbone                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/81_sovereign_ixp_5g_core_backbone/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/81_sovereign_ixp_5g_core_backbone/docker-compose.81_sovereign_ixp_5g_core_backbone.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "us failed to start\n Container matrix-edge-03-81_sovereign_ixp_5g_core_backbone not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-81_sovereign_ixp_5g_core_backbone not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-81_sovereign_ixp_5g_core_backbone not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-81_sovereign_ixp_5g_core_backbone not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 81_sovereign_ixp_5g_core_backbone",
-          "rc": 0,
-          "elapsed_ms": 10464.29,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_81_sovereign_ixp_5g_core_backbone...\n\u001b[1;32m[+] Scenario '81_sovereign_ixp_5g_core_backbone' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "82_autonomous_port_gantry_agv_fleet",
-      "profile": "motion_century",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2+RK4",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1047.29,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 82_autonomous_port_gantry_agv_fleet                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/82_autonomous_port_gantry_agv_fleet/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/82_autonomous_port_gantry_agv_fleet/docker-compose.82_autonomous_port_gantry_agv_fleet.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "d to start\n Container matrix-edge-03-82_autonomous_port_gantry_agv_fleet not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-82_autonomous_port_gantry_agv_fleet not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-82_autonomous_port_gantry_agv_fleet not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-82_autonomous_port_gantry_agv_fleet not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 82_autonomous_port_gantry_agv_fleet",
-          "rc": 0,
-          "elapsed_ms": 10444.05,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_82_autonomous_port_gantry_agv_fleet...\n\u001b[1;32m[+] Scenario '82_autonomous_port_gantry_agv_fleet' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "83_semiconductor_euv_fab_wafer_inspect",
-      "profile": "vision_century",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2+RK4",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1154.98,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 83_semiconductor_euv_fab_wafer_inspect                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/83_semiconductor_euv_fab_wafer_inspect/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/83_semiconductor_euv_fab_wafer_inspect/docker-compose.83_semiconductor_euv_fab_wafer_inspect.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "Container matrix-edge-03-83_semiconductor_euv_fab_wafer_inspect not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-83_semiconductor_euv_fab_wafer_inspect not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-83_semiconductor_euv_fab_wafer_inspect not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-83_semiconductor_euv_fab_wafer_inspect not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 83_semiconductor_euv_fab_wafer_inspect",
-          "rc": 0,
-          "elapsed_ms": 10432.72,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_83_semiconductor_euv_fab_wafer_inspect...\n\u001b[1;32m[+] Scenario '83_semiconductor_euv_fab_wafer_inspect' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
     {
       "slug": "84_intercontinental_multi_utility_grid",
       "profile": "all_five_cart_veto",
       "nexus_base": "http://127.0.0.1:19443",
       "maturity_tier": "L2+RK4",
-      "status": "FAIL",
+      "status": "PASS",
       "checks": [
         {
           "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1185.29,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 84_intercontinental_multi_utility_grid                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/84_intercontinental_multi_utility_grid/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/84_intercontinental_multi_utility_grid/docker-compose.84_intercontinental_multi_utility_grid.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "Container matrix-edge-03-84_intercontinental_multi_utility_grid not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-84_intercontinental_multi_utility_grid not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-84_intercontinental_multi_utility_grid not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-84_intercontinental_multi_utility_grid not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
+          "status": "PASS",
+          "detail": "launched 84_intercontinental_multi_utility_grid",
+          "rc": 0,
+          "elapsed_ms": 6678.72,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 84_intercontinental_multi_utility_grid                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/84_intercontinental_multi_utility_grid/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/84_intercontinental_multi_utility_grid/docker-compose.84_intercontinental_multi_utility_grid.yml\n\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
+        },
+        {
+          "name": "nexus_health_and_registration",
+          "status": "PASS",
+          "detail": "nodes=3 (registered)"
+        },
+        {
+          "name": "in_container_century_audit_all",
+          "status": "PASS",
+          "detail": "5-cartridge Option A audit-all passed inside edge-01",
+          "rc": 0,
+          "elapsed_ms": 93.33,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.386 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.088 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.574 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.533 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"909655e6f509deb40b276eb779bc35bf6168186dbd866ea7731cdeab3adc1513\"\n}"
+        },
+        {
+          "name": "plugins_d_mounted",
+          "status": "PASS",
+          "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
+          "rc": 0,
+          "elapsed_ms": 26.99,
+          "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
+        },
+        {
+          "name": "all_5_flagship_plugins_mounted",
+          "status": "PASS",
+          "detail": "found 5/5 flagship plugins in /etc/sentinel/plugins.d"
+        },
+        {
+          "name": "malformed_cart_veto_symbol_live",
+          "status": "PASS",
+          "detail": "CORE_MALFORMED_CART_FRAME present in mounted /usr/local/bin/sentinel",
+          "rc": 0,
+          "elapsed_ms": 25.96
+        },
+        {
+          "name": "ctest:TestPluginSupervisorCartridges",
+          "status": "PASS",
+          "detail": "CTest TestPluginSupervisorCartridges in /home/kami/blackbox-sentinel/build",
+          "rc": 0,
+          "elapsed_ms": 318.68,
+          "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 4: TestPluginSupervisorCartridges\n1/1 Test #4: TestPluginSupervisorCartridges ...   Passed    0.31 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.31 sec"
+        },
+        {
+          "name": "ctest:TestAll100PillarsIndustrial",
+          "status": "PASS",
+          "detail": "CTest TestAll100PillarsIndustrial in /home/kami/sentinel-century-pillars/build",
+          "rc": 0,
+          "elapsed_ms": 65.72,
+          "stdout_tail": "Test project /home/kami/sentinel-century-pillars/build\n    Start 7: TestAll100PillarsIndustrial\n1/1 Test #7: TestAll100PillarsIndustrial ......   Passed    0.06 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.06 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 84_intercontinental_multi_utility_grid",
           "rc": 0,
-          "elapsed_ms": 10450.82,
+          "elapsed_ms": 20766.22,
           "stdout_tail": "[*] Dismantling scenario project: matrix_84_intercontinental_multi_utility_grid...\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "85_geothermal_microgrid_fault_storm",
-      "profile": "frontier_f1_f14",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1187.02,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 85_geothermal_microgrid_fault_storm                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/85_geothermal_microgrid_fault_storm/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/85_geothermal_microgrid_fault_storm/docker-compose.85_geothermal_microgrid_fault_storm.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "d to start\n Container matrix-edge-03-85_geothermal_microgrid_fault_storm not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-85_geothermal_microgrid_fault_storm not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-85_geothermal_microgrid_fault_storm not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-85_geothermal_microgrid_fault_storm not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 85_geothermal_microgrid_fault_storm",
-          "rc": 0,
-          "elapsed_ms": 10442.12,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_85_geothermal_microgrid_fault_storm...\n\u001b[1;32m[+] Scenario '85_geothermal_microgrid_fault_storm' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "86_telecom_ransom_worm_active_honeynet",
-      "profile": "vaccine_deception",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1165.56,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 86_telecom_ransom_worm_active_honeynet                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/86_telecom_ransom_worm_active_honeynet/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/86_telecom_ransom_worm_active_honeynet/docker-compose.86_telecom_ransom_worm_active_honeynet.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "Container matrix-edge-03-86_telecom_ransom_worm_active_honeynet not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-86_telecom_ransom_worm_active_honeynet not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-86_telecom_ransom_worm_active_honeynet not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-86_telecom_ransom_worm_active_honeynet not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 86_telecom_ransom_worm_active_honeynet",
-          "rc": 0,
-          "elapsed_ms": 10457.17,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_86_telecom_ransom_worm_active_honeynet...\n\u001b[1;32m[+] Scenario '86_telecom_ransom_worm_active_honeynet' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "87_lng_liquefaction_compressor_safety",
-      "profile": "p02_cbf_envelope",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1164.91,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 87_lng_liquefaction_compressor_safety                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/87_lng_liquefaction_compressor_safety/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/87_lng_liquefaction_compressor_safety/docker-compose.87_lng_liquefaction_compressor_safety.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "rt\n Container matrix-edge-03-87_lng_liquefaction_compressor_safety not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-87_lng_liquefaction_compressor_safety not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-87_lng_liquefaction_compressor_safety not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-87_lng_liquefaction_compressor_safety not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 87_lng_liquefaction_compressor_safety",
-          "rc": 0,
-          "elapsed_ms": 10442.0,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_87_lng_liquefaction_compressor_safety...\n\u001b[1;32m[+] Scenario '87_lng_liquefaction_compressor_safety' dismantled successfully.\u001b[0m"
         }
       ]
     },
@@ -251,46 +91,63 @@
       "checks": [
         {
           "name": "scenario_up",
+          "status": "PASS",
+          "detail": "launched 88_central_bank_pqc_settlement_mesh",
+          "rc": 0,
+          "elapsed_ms": 6623.35,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 88_central_bank_pqc_settlement_mesh                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/88_central_bank_pqc_settlement_mesh/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/88_central_bank_pqc_settlement_mesh/docker-compose.88_central_bank_pqc_settlement_mesh.yml\n\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
+        },
+        {
+          "name": "nexus_health_and_registration",
+          "status": "PASS",
+          "detail": "nodes=3 (registered)"
+        },
+        {
+          "name": "in_container_century_audit_all",
           "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
+          "detail": "aryo-century audit-all failed or missing PASS token",
           "rc": 1,
-          "elapsed_ms": 952.74,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 88_central_bank_pqc_settlement_mesh                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/88_central_bank_pqc_settlement_mesh/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/88_central_bank_pqc_settlement_mesh/docker-compose.88_central_bank_pqc_settlement_mesh.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "d to start\n Container matrix-edge-03-88_central_bank_pqc_settlement_mesh not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-88_central_bank_pqc_settlement_mesh not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-88_central_bank_pqc_settlement_mesh not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-88_central_bank_pqc_settlement_mesh not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
+          "elapsed_ms": 64.79,
+          "stdout_tail": ",\n  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 57,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.561 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.976 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.332 },\n    \"motion-guard\": { \"passed\": 0, \"mean_ns\": 0.000 },\n    \"vision-guard\": { \"passed\": 0, \"mean_ns\": 0.000 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"069c9c1fef7c974187e5850bf49916ef01e9399fbee18210f7b4e7b956289242\"\n}"
+        },
+        {
+          "name": "plugins_d_mounted",
+          "status": "PASS",
+          "detail": "mounted plugins: net_guard_dissector_plugin.so",
+          "rc": 0,
+          "elapsed_ms": 29.92,
+          "stdout_tail": "net_guard_dissector_plugin.so"
+        },
+        {
+          "name": "nexus_openssl_mlkem1024",
+          "status": "PASS",
+          "detail": "OpenSSL KEM check inside matrix-nexus",
+          "rc": 0,
+          "elapsed_ms": 29.08,
+          "stdout_tail": "{ 1.2.840.113549.1.1.1, 2.5.8.1.1, RSA, rsaEncryption } @ default\n  { 1.2.840.10045.2.1, EC, id-ecPublicKey } @ default\n  { 1.3.101.110, X25519 } @ default\n  { 1.3.101.111, X448 } @ default\n  { 2.16.840.1.101.3.4.4.1, id-alg-ml-kem-512, ML-KEM-512, MLKEM512 } @ default\n  { 2.16.840.1.101.3.4.4.2, id-alg-ml-kem-768, ML-KEM-768, MLKEM768 } @ default\n  { 2.16.840.1.101.3.4.4.3, id-alg-ml-kem-1024, ML-KEM-1024, MLKEM1024 } @ default\n  X25519MLKEM768 @ default\n  X448MLKEM1024 @ default\n  SecP256r1MLKEM768 @ default\n  SecP384r1MLKEM1024 @ default\n  curveSM2MLKEM768 @ default"
+        },
+        {
+          "name": "nexus_p04_mldsa65_present",
+          "status": "PASS",
+          "detail": "P04 ML-DSA-65 attestation present in mounted sentinel-nexus",
+          "rc": 0,
+          "elapsed_ms": 26.49
+        },
+        {
+          "name": "ctest:TestHybridPqcP04",
+          "status": "PASS",
+          "detail": "CTest TestHybridPqcP04 in /home/kami/sentinel-nexus/build",
+          "rc": 0,
+          "elapsed_ms": 11.65,
+          "stdout_tail": "Test project /home/kami/sentinel-nexus/build\n    Start 3: TestHybridPqcP04\n1/1 Test #3: TestHybridPqcP04 .................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 88_central_bank_pqc_settlement_mesh",
           "rc": 0,
-          "elapsed_ms": 10458.87,
+          "elapsed_ms": 20756.28,
           "stdout_tail": "[*] Dismantling scenario project: matrix_88_central_bank_pqc_settlement_mesh...\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "89_grid_blackstart_shamir_key_vault",
-      "profile": "p45_shamir_slab",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 938.57,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 89_grid_blackstart_shamir_key_vault                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/89_grid_blackstart_shamir_key_vault/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/89_grid_blackstart_shamir_key_vault/docker-compose.89_grid_blackstart_shamir_key_vault.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "d to start\n Container matrix-edge-03-89_grid_blackstart_shamir_key_vault not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-89_grid_blackstart_shamir_key_vault not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-89_grid_blackstart_shamir_key_vault not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-89_grid_blackstart_shamir_key_vault not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 89_grid_blackstart_shamir_key_vault",
-          "rc": 0,
-          "elapsed_ms": 10417.59,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_89_grid_blackstart_shamir_key_vault...\n\u001b[1;32m[+] Scenario '89_grid_blackstart_shamir_key_vault' dismantled successfully.\u001b[0m"
         }
       ]
     },
@@ -303,19 +160,66 @@
       "checks": [
         {
           "name": "scenario_up",
+          "status": "PASS",
+          "detail": "launched 90_pharma_cleanroom_ai_copilot_soc",
+          "rc": 0,
+          "elapsed_ms": 6595.76,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 90_pharma_cleanroom_ai_copilot_soc                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/90_pharma_cleanroom_ai_copilot_soc/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/90_pharma_cleanroom_ai_copilot_soc/docker-compose.90_pharma_cleanroom_ai_copilot_soc.yml\n\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
+        },
+        {
+          "name": "nexus_health_and_registration",
+          "status": "PASS",
+          "detail": "nodes=3 (registered)"
+        },
+        {
+          "name": "in_container_century_audit_all",
+          "status": "PASS",
+          "detail": "5-cartridge Option A audit-all passed inside edge-01",
+          "rc": 0,
+          "elapsed_ms": 89.28,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.044 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.103 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 7.574 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 5.298 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.735 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"7d434792aeead384b2010db08b3c4a88313ea665ca0875589f7d08f95c860272\"\n}"
+        },
+        {
+          "name": "plugins_d_mounted",
+          "status": "PASS",
+          "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
+          "rc": 0,
+          "elapsed_ms": 30.66,
+          "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
+        },
+        {
+          "name": "trism_model_ro_mounted",
+          "status": "PASS",
+          "detail": "705M offline model.onnx mounted :ro inside edge-01",
+          "rc": 0,
+          "elapsed_ms": 31.18
+        },
+        {
+          "name": "nexus_path_traversal_blocked",
           "status": "FAIL",
-          "detail": "scenario_engine.py load failed",
-          "rc": 1,
-          "elapsed_ms": 1231.54,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 90_pharma_cleanroom_ai_copilot_soc                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/90_pharma_cleanroom_ai_copilot_soc/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/90_pharma_cleanroom_ai_copilot_soc/docker-compose.90_pharma_cleanroom_ai_copilot_soc.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
-          "stderr_tail": "ailed to start\n Container matrix-edge-03-90_pharma_cleanroom_ai_copilot_soc not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-01-90_pharma_cleanroom_ai_copilot_soc not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-apparatus-90_pharma_cleanroom_ai_copilot_soc not started: condition \"service_healthy\" of service \"nexus\" not met \n Container matrix-edge-02-90_pharma_cleanroom_ai_copilot_soc not started: condition \"service_healthy\" of service \"nexus\" not met \ndependency failed to start: container matrix-nexus is unhealthy"
+          "detail": "HTTP status=200 (expected 400/403/404 without passwd leakage)"
+        },
+        {
+          "name": "nexus_shell_free_posix_spawnp",
+          "status": "PASS",
+          "detail": "Wave 3-4 posix_spawnp verified in mounted sentinel-nexus",
+          "rc": 0,
+          "elapsed_ms": 30.8
+        },
+        {
+          "name": "ctest:TestB1B6Offline",
+          "status": "PASS",
+          "detail": "CTest TestB1B6Offline in /home/kami/blackbox-sentinel/build",
+          "rc": 0,
+          "elapsed_ms": 11.15,
+          "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 3: TestB1B6Offline\n1/1 Test #3: TestB1B6Offline ..................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 90_pharma_cleanroom_ai_copilot_soc",
           "rc": 0,
-          "elapsed_ms": 10442.97,
+          "elapsed_ms": 20791.46,
           "stdout_tail": "[*] Dismantling scenario project: matrix_90_pharma_cleanroom_ai_copilot_soc...\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' dismantled successfully.\u001b[0m"
         }
       ]
