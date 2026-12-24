@@ -1,121 +1,47 @@
 {
   "suite": "sentinel-matrix-option-a-docker-79-90",
-  "timestamp_utc": "2026-12-24T09:31:17Z",
+  "timestamp_utc": "2026-12-24T09:40:25Z",
   "summary": {
-    "total": 3,
+    "total": 1,
     "pass": 1,
-    "fail": 2,
+    "fail": 0,
     "dry_run": 0
   },
   "results": [
-    {
-      "slug": "84_intercontinental_multi_utility_grid",
-      "profile": "all_five_cart_veto",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2+RK4",
-      "status": "PASS",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "PASS",
-          "detail": "launched 84_intercontinental_multi_utility_grid",
-          "rc": 0,
-          "elapsed_ms": 6678.72,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 84_intercontinental_multi_utility_grid                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/84_intercontinental_multi_utility_grid/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/84_intercontinental_multi_utility_grid/docker-compose.84_intercontinental_multi_utility_grid.yml\n\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
-        },
-        {
-          "name": "nexus_health_and_registration",
-          "status": "PASS",
-          "detail": "nodes=3 (registered)"
-        },
-        {
-          "name": "in_container_century_audit_all",
-          "status": "PASS",
-          "detail": "5-cartridge Option A audit-all passed inside edge-01",
-          "rc": 0,
-          "elapsed_ms": 93.33,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.386 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.088 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.574 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.533 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"909655e6f509deb40b276eb779bc35bf6168186dbd866ea7731cdeab3adc1513\"\n}"
-        },
-        {
-          "name": "plugins_d_mounted",
-          "status": "PASS",
-          "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
-          "rc": 0,
-          "elapsed_ms": 26.99,
-          "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
-        },
-        {
-          "name": "all_5_flagship_plugins_mounted",
-          "status": "PASS",
-          "detail": "found 5/5 flagship plugins in /etc/sentinel/plugins.d"
-        },
-        {
-          "name": "malformed_cart_veto_symbol_live",
-          "status": "PASS",
-          "detail": "CORE_MALFORMED_CART_FRAME present in mounted /usr/local/bin/sentinel",
-          "rc": 0,
-          "elapsed_ms": 25.96
-        },
-        {
-          "name": "ctest:TestPluginSupervisorCartridges",
-          "status": "PASS",
-          "detail": "CTest TestPluginSupervisorCartridges in /home/kami/blackbox-sentinel/build",
-          "rc": 0,
-          "elapsed_ms": 318.68,
-          "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 4: TestPluginSupervisorCartridges\n1/1 Test #4: TestPluginSupervisorCartridges ...   Passed    0.31 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.31 sec"
-        },
-        {
-          "name": "ctest:TestAll100PillarsIndustrial",
-          "status": "PASS",
-          "detail": "CTest TestAll100PillarsIndustrial in /home/kami/sentinel-century-pillars/build",
-          "rc": 0,
-          "elapsed_ms": 65.72,
-          "stdout_tail": "Test project /home/kami/sentinel-century-pillars/build\n    Start 7: TestAll100PillarsIndustrial\n1/1 Test #7: TestAll100PillarsIndustrial ......   Passed    0.06 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.06 sec"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 84_intercontinental_multi_utility_grid",
-          "rc": 0,
-          "elapsed_ms": 20766.22,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_84_intercontinental_multi_utility_grid...\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
     {
       "slug": "88_central_bank_pqc_settlement_mesh",
       "profile": "p04_pqc_nexus",
       "nexus_base": "http://127.0.0.1:19443",
       "maturity_tier": "L2",
-      "status": "FAIL",
+      "status": "PASS",
       "checks": [
         {
           "name": "scenario_up",
           "status": "PASS",
           "detail": "launched 88_central_bank_pqc_settlement_mesh",
           "rc": 0,
-          "elapsed_ms": 6623.35,
+          "elapsed_ms": 6613.05,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 88_central_bank_pqc_settlement_mesh                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/88_central_bank_pqc_settlement_mesh/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/88_central_bank_pqc_settlement_mesh/docker-compose.88_central_bank_pqc_settlement_mesh.yml\n\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=1 (registered)"
         },
         {
           "name": "in_container_century_audit_all",
-          "status": "FAIL",
-          "detail": "aryo-century audit-all failed or missing PASS token",
-          "rc": 1,
-          "elapsed_ms": 64.79,
-          "stdout_tail": ",\n  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 57,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.561 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.976 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.332 },\n    \"motion-guard\": { \"passed\": 0, \"mean_ns\": 0.000 },\n    \"vision-guard\": { \"passed\": 0, \"mean_ns\": 0.000 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"069c9c1fef7c974187e5850bf49916ef01e9399fbee18210f7b4e7b956289242\"\n}"
+          "status": "PASS",
+          "detail": "5-cartridge Option A audit-all passed inside edge-01",
+          "rc": 0,
+          "elapsed_ms": 86.56,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.386 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.525 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.300 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.328 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.217 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"3531224b9dc5495704669c1d2a39c416a0061c4329744806258e447c7205f47c\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: net_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 29.92,
+          "elapsed_ms": 28.79,
           "stdout_tail": "net_guard_dissector_plugin.so"
         },
         {
@@ -123,7 +49,7 @@
           "status": "PASS",
           "detail": "OpenSSL KEM check inside matrix-nexus",
           "rc": 0,
-          "elapsed_ms": 29.08,
+          "elapsed_ms": 28.4,
           "stdout_tail": "{ 1.2.840.113549.1.1.1, 2.5.8.1.1, RSA, rsaEncryption } @ default\n  { 1.2.840.10045.2.1, EC, id-ecPublicKey } @ default\n  { 1.3.101.110, X25519 } @ default\n  { 1.3.101.111, X448 } @ default\n  { 2.16.840.1.101.3.4.4.1, id-alg-ml-kem-512, ML-KEM-512, MLKEM512 } @ default\n  { 2.16.840.1.101.3.4.4.2, id-alg-ml-kem-768, ML-KEM-768, MLKEM768 } @ default\n  { 2.16.840.1.101.3.4.4.3, id-alg-ml-kem-1024, ML-KEM-1024, MLKEM1024 } @ default\n  X25519MLKEM768 @ default\n  X448MLKEM1024 @ default\n  SecP256r1MLKEM768 @ default\n  SecP384r1MLKEM1024 @ default\n  curveSM2MLKEM768 @ default"
         },
         {
@@ -131,96 +57,23 @@
           "status": "PASS",
           "detail": "P04 ML-DSA-65 attestation present in mounted sentinel-nexus",
           "rc": 0,
-          "elapsed_ms": 26.49
+          "elapsed_ms": 27.73
         },
         {
           "name": "ctest:TestHybridPqcP04",
           "status": "PASS",
           "detail": "CTest TestHybridPqcP04 in /home/kami/sentinel-nexus/build",
           "rc": 0,
-          "elapsed_ms": 11.65,
-          "stdout_tail": "Test project /home/kami/sentinel-nexus/build\n    Start 3: TestHybridPqcP04\n1/1 Test #3: TestHybridPqcP04 .................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
+          "elapsed_ms": 11.71,
+          "stdout_tail": "Test project /home/kami/sentinel-nexus/build\n    Start 3: TestHybridPqcP04\n1/1 Test #3: TestHybridPqcP04 .................   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 88_central_bank_pqc_settlement_mesh",
           "rc": 0,
-          "elapsed_ms": 20756.28,
+          "elapsed_ms": 20731.45,
           "stdout_tail": "[*] Dismantling scenario project: matrix_88_central_bank_pqc_settlement_mesh...\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' dismantled successfully.\u001b[0m"
-        }
-      ]
-    },
-    {
-      "slug": "90_pharma_cleanroom_ai_copilot_soc",
-      "profile": "offline_trism_secdebt",
-      "nexus_base": "http://127.0.0.1:19443",
-      "maturity_tier": "L2/L3",
-      "status": "FAIL",
-      "checks": [
-        {
-          "name": "scenario_up",
-          "status": "PASS",
-          "detail": "launched 90_pharma_cleanroom_ai_copilot_soc",
-          "rc": 0,
-          "elapsed_ms": 6595.76,
-          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 90_pharma_cleanroom_ai_copilot_soc                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/90_pharma_cleanroom_ai_copilot_soc/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/90_pharma_cleanroom_ai_copilot_soc/docker-compose.90_pharma_cleanroom_ai_copilot_soc.yml\n\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
-        },
-        {
-          "name": "nexus_health_and_registration",
-          "status": "PASS",
-          "detail": "nodes=3 (registered)"
-        },
-        {
-          "name": "in_container_century_audit_all",
-          "status": "PASS",
-          "detail": "5-cartridge Option A audit-all passed inside edge-01",
-          "rc": 0,
-          "elapsed_ms": 89.28,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.044 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.103 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 7.574 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 5.298 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.735 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"7d434792aeead384b2010db08b3c4a88313ea665ca0875589f7d08f95c860272\"\n}"
-        },
-        {
-          "name": "plugins_d_mounted",
-          "status": "PASS",
-          "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
-          "rc": 0,
-          "elapsed_ms": 30.66,
-          "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
-        },
-        {
-          "name": "trism_model_ro_mounted",
-          "status": "PASS",
-          "detail": "705M offline model.onnx mounted :ro inside edge-01",
-          "rc": 0,
-          "elapsed_ms": 31.18
-        },
-        {
-          "name": "nexus_path_traversal_blocked",
-          "status": "FAIL",
-          "detail": "HTTP status=200 (expected 400/403/404 without passwd leakage)"
-        },
-        {
-          "name": "nexus_shell_free_posix_spawnp",
-          "status": "PASS",
-          "detail": "Wave 3-4 posix_spawnp verified in mounted sentinel-nexus",
-          "rc": 0,
-          "elapsed_ms": 30.8
-        },
-        {
-          "name": "ctest:TestB1B6Offline",
-          "status": "PASS",
-          "detail": "CTest TestB1B6Offline in /home/kami/blackbox-sentinel/build",
-          "rc": 0,
-          "elapsed_ms": 11.15,
-          "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 3: TestB1B6Offline\n1/1 Test #3: TestB1B6Offline ..................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
-        },
-        {
-          "name": "scenario_down",
-          "status": "PASS",
-          "detail": "teardown 90_pharma_cleanroom_ai_copilot_soc",
-          "rc": 0,
-          "elapsed_ms": 20791.46,
-          "stdout_tail": "[*] Dismantling scenario project: matrix_90_pharma_cleanroom_ai_copilot_soc...\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' dismantled successfully.\u001b[0m"
         }
       ]
     }
