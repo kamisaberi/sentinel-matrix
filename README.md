@@ -418,3 +418,43 @@ If you utilize Sentinel-Matrix in your research, academic publications, or cyber
 **Aryorithm Technologies B.V.**  
 *Autonomous Sub-Microsecond Edge Defense for Critical Cyber-Physical Infrastructure*  
 Amsterdam, The Netherlands \quad\textbar\quad Website: [https://aryorithm.com](https://aryorithm.com) \quad\textbar\quad Direct Inquiries: `kamran.saberifard@aryorithm.com`
+
+<!-- BEGIN OPTION-A-DOCKER-79-90-2026-12-24 -->
+
+## Option A Real-World Docker Scenario Tier (`79–90`, Certified December 24, 2026)
+
+**Author & Chief Systems Architect:** Kamran Saberifard, Department of Computer Engineering, Mehr Astan University, Astaneh-ye Ashrafiyeh, Iran
+
+Twelve real-world critical-infrastructure scenarios (`79–90`) extend the authoritative `sentinel-fs` catalog (`~/.sentinel/scenarios/catalog/`) without altering legacy scenarios `01–78`, `sentinel-matrix/shared/`, or `sentinel-stack/`. Containers reuse existing local Docker images with zero-copy read-only bind mounts to `/usr/local/{bin,lib}` (including `libsentinelfs.so`, all five December 23 `lib*_guard.so` runtime libraries, `{xdp_drop,live_sbom}.o`, and Scenario `90`'s `705M` `model.onnx`) and isolated host Nexus ports (`15051/19443/19444`).
+
+* **Provisioner:** `/home/kami/sentinel-matrix/tools/provision_option_a_scenarios.py`
+* **Sequential Verification Harness:** `/home/kami/sentinel-matrix/tools/run_option_a_docker_suite.py`
+* **Latest Certified Ledger:** `/home/kami/sentinel-matrix/shared/logs/option_a_docker_suite_report.json`
+* **Verified Result:** `PASS=12 FAIL=0 DRY_RUN=0` (`104 / 104` individual live checks, `36 / 36` registered edge nodes across `3/3` quorum on every scenario)
+
+| Scenario Slug | Subnet | Maturity | Quorum | Checks | Verified Highlights |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| `79_hvdc_converter_station_grid_guard` | `10.240.179.0/24` | `L2+RK4` | `3 / 3` | `9 / 9` | `audit-all`, `P41` bench, `aryo ics`, `TestCenturyDispatchIcs`, `TestIndustrialRk4Soak` |
+| `80_leo_cislunar_relay_constellation` | `10.240.180.0/24` | `L2+RK4` | `3 / 3` | `7 / 7` | `audit-all`, `aryo aerospace`, `TestCenturyDispatchCcsds` |
+| `81_sovereign_ixp_5g_core_backbone` | `10.240.181.0/24` | `L2+RK4` | `3 / 3` | `10 / 10` | `audit-all`, `xdp_drop.o`, `aryo net`, `TestCenturyDispatchNet`, `TestXdpOffloadP01`, `TestCorePillarsP08P11` |
+| `82_autonomous_port_gantry_agv_fleet` | `10.240.182.0/24` | `L2+RK4` | `3 / 3` | `7 / 7` | `audit-all`, `aryo motion`, `TestCenturyDispatchMotion` |
+| `83_semiconductor_euv_fab_wafer_inspect` | `10.240.183.0/24` | `L2+RK4` | `3 / 3` | `7 / 7` | `audit-all`, `aryo vision`, `TestCenturyDispatchVision` |
+| `84_intercontinental_multi_utility_grid` | `10.240.184.0/24` | `L2+RK4` | `3 / 3` | `9 / 9` | `5/5` plugins mounted, `audit-all`, `CORE_MALFORMED_CART_FRAME`, `TestPluginSupervisorCartridges`, `TestAll100PillarsIndustrial` |
+| `85_geothermal_microgrid_fault_storm` | `10.240.185.0/24` | `L2` | `3 / 3` | `7 / 7` | `audit-all`, `classify_frontier_f2`, `TestThreatCorrelatorFrontier` |
+| `86_telecom_ransom_worm_active_honeynet` | `10.240.186.0/24` | `L2` | `3 / 3` | `9 / 9` | `audit-all`, `live_sbom.o`, `TestEbpfVaccineF15`, `TestActiveDeceptionC6`, `TestB1B6Offline` |
+| `87_lng_liquefaction_compressor_safety` | `10.240.187.0/24` | `L2` | `3 / 3` | `7 / 7` | `audit-all`, `aryo-century verify P02`, `TestCenturyDispatchIcs` |
+| `88_central_bank_pqc_settlement_mesh` | `10.240.188.0/24` | `L2` | `3 / 3` | `8 / 8` | `audit-all`, `ML-KEM-1024`, `ML-DSA-65`, `TestHybridPqcP04` |
+| `89_grid_blackstart_shamir_key_vault` | `10.240.189.0/24` | `L2` | `3 / 3` | `11 / 11` | `split 2-of-3`, `reconstruct rc=0 byte_exact=True` (`s1+s3`), `duplicate s1+s1 rc=1`, `tampered s2 rc=1`, `zeroize` |
+| `90_pharma_cleanroom_ai_copilot_soc` | `10.240.190.0/24` | `L2/L3` | `3 / 3` | `13 / 13` | `GET /` `HTTP 200` (`bytes=93425`), `4/4` `CWE-22` `HTTP 403` (`passwd_leak=False`), `model.onnx` `:ro`, `posix_spawnp`, `TestB1B6Offline` |
+
+### Quick Usage
+
+```bash
+python3 /home/kami/sentinel-matrix/tools/provision_option_a_scenarios.py --force
+python3 /home/kami/sentinel-matrix/tools/run_option_a_docker_suite.py --only 84,88,89,90 --with-ctest
+python3 /home/kami/sentinel-matrix/tools/run_option_a_docker_suite.py --with-ctest
+```
+
+**Honest Scope Note:** `L4` external formal solvers and physical hardware (`Z3`, `dReal`, `Lean 4`, standalone zk-STARK prover, BlueField-3/IPU, TDX/SEV-SNP, QKD-014, physical plant rigs) are absent locally and are not claimed by these Docker scenarios.
+
+<!-- END OPTION-A-DOCKER-79-90-2026-12-24 -->

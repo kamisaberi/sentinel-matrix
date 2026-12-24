@@ -1,6 +1,6 @@
 {
   "suite": "sentinel-matrix-option-a-docker-79-90",
-  "timestamp_utc": "2026-12-24T10:10:38Z",
+  "timestamp_utc": "2026-12-24T11:11:25Z",
   "summary": {
     "total": 12,
     "pass": 12,
@@ -20,28 +20,28 @@
           "status": "PASS",
           "detail": "launched 79_hvdc_converter_station_grid_guard",
           "rc": 0,
-          "elapsed_ms": 6623.69,
+          "elapsed_ms": 6373.13,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 79_hvdc_converter_station_grid_guard                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/79_hvdc_converter_station_grid_guard/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/79_hvdc_converter_station_grid_guard/docker-compose.79_hvdc_converter_station_grid_guard.yml\n\n\u001b[1;32m[+] Scenario '79_hvdc_converter_station_grid_guard' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 89.98,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.561 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.904 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.264 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.931 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"070d30f2c1ed37ab89f730ae331a646599adb8af61d3bcb44a18fa9182b1bc47\"\n}"
+          "elapsed_ms": 87.6,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.233 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.600 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 8.686 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.387 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.388 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"77f40adc81dd276b90ec20da3b54c97acbcff309e5500fb75912b0f31bd2dce5\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ics_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 32.91,
+          "elapsed_ms": 27.63,
           "stdout_tail": "ics_guard_dissector_plugin.so"
         },
         {
@@ -49,15 +49,15 @@
           "status": "PASS",
           "detail": "in-container P41 dispatch benchmark",
           "rc": 0,
-          "elapsed_ms": 40.15,
-          "stdout_tail": "[aryo-century] Cartridge: org.aryorithm.plugin.ics_guard\n[aryo-century] P41 Mean : 4.39398 ns/frame (<120 ns SLA PASS)"
+          "elapsed_ms": 41.45,
+          "stdout_tail": "[aryo-century] Cartridge: org.aryorithm.plugin.ics_guard\n[aryo-century] P41 Mean : 4.39154 ns/frame (<120 ns SLA PASS)"
         },
         {
           "name": "host_aryo_ics_verify",
           "status": "PASS",
           "detail": "host aryo ics verify-modbus",
           "rc": 0,
-          "elapsed_ms": 15.94,
+          "elapsed_ms": 15.27,
           "stdout_tail": "[aryo-ics] Modbus FC03 Read  : PASS\n[aryo-ics] Modbus FC05 Write : REJECT_MODBUS_UNAUTHORIZED_WRITE"
         },
         {
@@ -65,15 +65,15 @@
           "status": "PASS",
           "detail": "CTest TestCenturyDispatchIcs in /home/kami/ics-guard/build",
           "rc": 0,
-          "elapsed_ms": 23.02,
-          "stdout_tail": "Test project /home/kami/ics-guard/build\n    Start 8: TestCenturyDispatchIcs\n1/1 Test #8: TestCenturyDispatchIcs ...........   Passed    0.02 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
+          "elapsed_ms": 21.85,
+          "stdout_tail": "Test project /home/kami/ics-guard/build\n    Start 8: TestCenturyDispatchIcs\n1/1 Test #8: TestCenturyDispatchIcs ...........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
         },
         {
           "name": "ctest:TestIndustrialRk4Soak",
           "status": "PASS",
           "detail": "CTest TestIndustrialRk4Soak in /home/kami/sentinel-century-pillars/build",
           "rc": 0,
-          "elapsed_ms": 18.25,
+          "elapsed_ms": 17.21,
           "stdout_tail": "Test project /home/kami/sentinel-century-pillars/build\n    Start 8: TestIndustrialRk4Soak\n1/1 Test #8: TestIndustrialRk4Soak ............   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
@@ -81,7 +81,7 @@
           "status": "PASS",
           "detail": "teardown 79_hvdc_converter_station_grid_guard",
           "rc": 0,
-          "elapsed_ms": 20768.0,
+          "elapsed_ms": 20761.52,
           "stdout_tail": "[*] Dismantling scenario project: matrix_79_hvdc_converter_station_grid_guard...\n\u001b[1;32m[+] Scenario '79_hvdc_converter_station_grid_guard' dismantled successfully.\u001b[0m"
         }
       ]
@@ -98,28 +98,28 @@
           "status": "PASS",
           "detail": "launched 80_leo_cislunar_relay_constellation",
           "rc": 0,
-          "elapsed_ms": 6516.92,
+          "elapsed_ms": 6591.88,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 80_leo_cislunar_relay_constellation                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/80_leo_cislunar_relay_constellation/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/80_leo_cislunar_relay_constellation/docker-compose.80_leo_cislunar_relay_constellation.yml\n\n\u001b[1;32m[+] Scenario '80_leo_cislunar_relay_constellation' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=1 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 88.22,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.578 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.047 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.262 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.212 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.847 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"ce0d95fb6d9bfa13712db8858661a4452f875ebf1d49d812fa838f7834285651\"\n}"
+          "elapsed_ms": 85.8,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.402 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.463 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.651 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"83ffeaffac246f03e70b4012987670426056ebba4a49e78a126810de6c51cfee\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ccsds_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 29.57,
+          "elapsed_ms": 48.7,
           "stdout_tail": "ccsds_guard_dissector_plugin.so"
         },
         {
@@ -127,15 +127,15 @@
           "status": "PASS",
           "detail": "host aryo aerospace verify-ccsds",
           "rc": 0,
-          "elapsed_ms": 15.24,
-          "stdout_tail": "[aryo-aerospace] CCSDS 132/133 Frame Result: PASS\n[aryo-aerospace] Latency: 1989.21 ns"
+          "elapsed_ms": 14.81,
+          "stdout_tail": "[aryo-aerospace] CCSDS 132/133 Frame Result: PASS\n[aryo-aerospace] Latency: 1992.97 ns"
         },
         {
           "name": "ctest:TestCenturyDispatchCcsds",
           "status": "PASS",
           "detail": "CTest TestCenturyDispatchCcsds in /home/kami/ccsds-guard/build",
           "rc": 0,
-          "elapsed_ms": 22.07,
+          "elapsed_ms": 21.36,
           "stdout_tail": "Test project /home/kami/ccsds-guard/build\n    Start 7: TestCenturyDispatchCcsds\n1/1 Test #7: TestCenturyDispatchCcsds .........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
         },
         {
@@ -143,7 +143,7 @@
           "status": "PASS",
           "detail": "teardown 80_leo_cislunar_relay_constellation",
           "rc": 0,
-          "elapsed_ms": 20734.39,
+          "elapsed_ms": 20758.37,
           "stdout_tail": "[*] Dismantling scenario project: matrix_80_leo_cislunar_relay_constellation...\n\u001b[1;32m[+] Scenario '80_leo_cislunar_relay_constellation' dismantled successfully.\u001b[0m"
         }
       ]
@@ -160,28 +160,28 @@
           "status": "PASS",
           "detail": "launched 81_sovereign_ixp_5g_core_backbone",
           "rc": 0,
-          "elapsed_ms": 6579.88,
+          "elapsed_ms": 6560.72,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 81_sovereign_ixp_5g_core_backbone                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/81_sovereign_ixp_5g_core_backbone/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/81_sovereign_ixp_5g_core_backbone/docker-compose.81_sovereign_ixp_5g_core_backbone.yml\n\n\u001b[1;32m[+] Scenario '81_sovereign_ixp_5g_core_backbone' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 90.42,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.218 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.601 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.264 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.387 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"0f79f8358e75ab092a4ef25c4a70f4fe003dfdd96ce7eb01ad1754d3bf193d27\"\n}"
+          "elapsed_ms": 89.05,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.386 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.343 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.276 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.400 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"ad3e6987c732fa0ef24294fb0fa967f4e51ccdf52238d16f7bd0f54394936877\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: net_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 30.64,
+          "elapsed_ms": 31.26,
           "stdout_tail": "net_guard_dissector_plugin.so"
         },
         {
@@ -189,14 +189,14 @@
           "status": "PASS",
           "detail": "xdp_drop.o visible inside edge-01",
           "rc": 0,
-          "elapsed_ms": 27.83
+          "elapsed_ms": 28.61
         },
         {
           "name": "host_aryo_net_gtpu",
           "status": "PASS",
           "detail": "host aryo net verify-gtpu",
           "rc": 0,
-          "elapsed_ms": 14.76,
+          "elapsed_ms": 15.57,
           "stdout_tail": "[aryo-net] eMBB Slice-Hopping Result: REJECT_GTPU_SLICE_HOPPING"
         },
         {
@@ -204,15 +204,15 @@
           "status": "PASS",
           "detail": "CTest TestCenturyDispatchNet in /home/kami/net-guard/build",
           "rc": 0,
-          "elapsed_ms": 21.55,
-          "stdout_tail": "Test project /home/kami/net-guard/build\n    Start 8: TestCenturyDispatchNet\n1/1 Test #8: TestCenturyDispatchNet ...........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
+          "elapsed_ms": 22.36,
+          "stdout_tail": "Test project /home/kami/net-guard/build\n    Start 8: TestCenturyDispatchNet\n1/1 Test #8: TestCenturyDispatchNet ...........   Passed    0.02 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
         },
         {
           "name": "ctest:TestXdpOffloadP01",
           "status": "PASS",
           "detail": "CTest TestXdpOffloadP01 in /home/kami/blackbox-essential/build",
           "rc": 0,
-          "elapsed_ms": 7.44,
+          "elapsed_ms": 7.73,
           "stdout_tail": "Test project /home/kami/blackbox-essential/build\n    Start 1: TestXdpOffloadP01\n1/1 Test #1: TestXdpOffloadP01 ................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec"
         },
         {
@@ -220,7 +220,7 @@
           "status": "PASS",
           "detail": "CTest TestCorePillarsP08P11 in /home/kami/blackbox-essential/build",
           "rc": 0,
-          "elapsed_ms": 6.42,
+          "elapsed_ms": 7.21,
           "stdout_tail": "Test project /home/kami/blackbox-essential/build\n    Start 2: TestCorePillarsP08P11\n1/1 Test #2: TestCorePillarsP08P11 ............   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec"
         },
         {
@@ -228,7 +228,7 @@
           "status": "PASS",
           "detail": "teardown 81_sovereign_ixp_5g_core_backbone",
           "rc": 0,
-          "elapsed_ms": 20749.49,
+          "elapsed_ms": 20735.08,
           "stdout_tail": "[*] Dismantling scenario project: matrix_81_sovereign_ixp_5g_core_backbone...\n\u001b[1;32m[+] Scenario '81_sovereign_ixp_5g_core_backbone' dismantled successfully.\u001b[0m"
         }
       ]
@@ -245,28 +245,28 @@
           "status": "PASS",
           "detail": "launched 82_autonomous_port_gantry_agv_fleet",
           "rc": 0,
-          "elapsed_ms": 6625.44,
+          "elapsed_ms": 6582.54,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 82_autonomous_port_gantry_agv_fleet                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/82_autonomous_port_gantry_agv_fleet/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/82_autonomous_port_gantry_agv_fleet/docker-compose.82_autonomous_port_gantry_agv_fleet.yml\n\n\u001b[1;32m[+] Scenario '82_autonomous_port_gantry_agv_fleet' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 138.47,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.737 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.263 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.265 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.053 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.218 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"c834414a8641cb72d8db934ae4fdf7874a9498be6709c9ddd51b82384c55600f\"\n}"
+          "elapsed_ms": 89.93,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.398 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.420 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.175 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.562 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"106c8f7048e5cd496ff869ad07eeba79c97ee63b1ac745343816d855dd05ad8e\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: motion_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 28.61,
+          "elapsed_ms": 31.21,
           "stdout_tail": "motion_guard_dissector_plugin.so"
         },
         {
@@ -274,7 +274,7 @@
           "status": "PASS",
           "detail": "host aryo motion verify-ethercat",
           "rc": 0,
-          "elapsed_ms": 14.8,
+          "elapsed_ms": 15.09,
           "stdout_tail": "[aryo-motion] EtherCAT Joint Surge: REJECT_ETHERCAT_JOINT_SURGE"
         },
         {
@@ -282,15 +282,15 @@
           "status": "PASS",
           "detail": "CTest TestCenturyDispatchMotion in /home/kami/motion-guard/build",
           "rc": 0,
-          "elapsed_ms": 20.81,
-          "stdout_tail": "Test project /home/kami/motion-guard/build\n    Start 8: TestCenturyDispatchMotion\n1/1 Test #8: TestCenturyDispatchMotion ........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
+          "elapsed_ms": 21.08,
+          "stdout_tail": "Test project /home/kami/motion-guard/build\n    Start 8: TestCenturyDispatchMotion\n1/1 Test #8: TestCenturyDispatchMotion ........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 82_autonomous_port_gantry_agv_fleet",
           "rc": 0,
-          "elapsed_ms": 20822.03,
+          "elapsed_ms": 20776.74,
           "stdout_tail": "[*] Dismantling scenario project: matrix_82_autonomous_port_gantry_agv_fleet...\n\u001b[1;32m[+] Scenario '82_autonomous_port_gantry_agv_fleet' dismantled successfully.\u001b[0m"
         }
       ]
@@ -307,28 +307,28 @@
           "status": "PASS",
           "detail": "launched 83_semiconductor_euv_fab_wafer_inspect",
           "rc": 0,
-          "elapsed_ms": 6580.34,
+          "elapsed_ms": 6615.43,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 83_semiconductor_euv_fab_wafer_inspect                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/83_semiconductor_euv_fab_wafer_inspect/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/83_semiconductor_euv_fab_wafer_inspect/docker-compose.83_semiconductor_euv_fab_wafer_inspect.yml\n\n\u001b[1;32m[+] Scenario '83_semiconductor_euv_fab_wafer_inspect' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 98.58,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.039 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 6.029 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.264 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.225 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.739 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"6985685ef5cbe31127c1f56471d9cd53fb3cb42b5113532d7a7bea5ea2121872\"\n}"
+          "elapsed_ms": 86.29,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.387 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.947 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.262 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.414 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"8f117c807963e46616386b646ed256e83c6fe559162d20a1cda9c5ab723aea3c\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: vision_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 37.39,
+          "elapsed_ms": 31.76,
           "stdout_tail": "vision_guard_dissector_plugin.so"
         },
         {
@@ -336,7 +336,7 @@
           "status": "PASS",
           "detail": "host aryo vision verify-shm",
           "rc": 0,
-          "elapsed_ms": 14.54,
+          "elapsed_ms": 14.83,
           "stdout_tail": "[aryo-vision] HIPAA RAM-Only Violation: REJECT_VISION_PRIVACY_RETENTION_VIOLATION"
         },
         {
@@ -344,7 +344,7 @@
           "status": "PASS",
           "detail": "CTest TestCenturyDispatchVision in /home/kami/vision-guard/build",
           "rc": 0,
-          "elapsed_ms": 21.15,
+          "elapsed_ms": 21.16,
           "stdout_tail": "Test project /home/kami/vision-guard/build\n    Start 7: TestCenturyDispatchVision\n1/1 Test #7: TestCenturyDispatchVision ........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
         },
         {
@@ -352,7 +352,7 @@
           "status": "PASS",
           "detail": "teardown 83_semiconductor_euv_fab_wafer_inspect",
           "rc": 0,
-          "elapsed_ms": 20842.95,
+          "elapsed_ms": 20798.56,
           "stdout_tail": "[*] Dismantling scenario project: matrix_83_semiconductor_euv_fab_wafer_inspect...\n\u001b[1;32m[+] Scenario '83_semiconductor_euv_fab_wafer_inspect' dismantled successfully.\u001b[0m"
         }
       ]
@@ -369,28 +369,28 @@
           "status": "PASS",
           "detail": "launched 84_intercontinental_multi_utility_grid",
           "rc": 0,
-          "elapsed_ms": 6519.25,
+          "elapsed_ms": 6741.29,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 84_intercontinental_multi_utility_grid                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/84_intercontinental_multi_utility_grid/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/84_intercontinental_multi_utility_grid/docker-compose.84_intercontinental_multi_utility_grid.yml\n\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 116.9,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 5.364 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.089 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.256 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.626 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"1531dcdf291b2821c7200deb2425c6e7f10218e4019062510e4b8d9383c5a91b\"\n}"
+          "elapsed_ms": 90.28,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 8.936 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 8.759 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 8.574 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 7.542 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 7.454 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"bef230123a4fd3ffc50d8cfbad436d5706a32741f9015e2e670f04d03c8cffdc\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 28.01,
+          "elapsed_ms": 31.64,
           "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
         },
         {
@@ -403,14 +403,14 @@
           "status": "PASS",
           "detail": "CORE_MALFORMED_CART_FRAME present in mounted /usr/local/bin/sentinel",
           "rc": 0,
-          "elapsed_ms": 25.65
+          "elapsed_ms": 29.89
         },
         {
           "name": "ctest:TestPluginSupervisorCartridges",
           "status": "PASS",
           "detail": "CTest TestPluginSupervisorCartridges in /home/kami/blackbox-sentinel/build",
           "rc": 0,
-          "elapsed_ms": 318.19,
+          "elapsed_ms": 319.07,
           "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 4: TestPluginSupervisorCartridges\n1/1 Test #4: TestPluginSupervisorCartridges ...   Passed    0.31 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.31 sec"
         },
         {
@@ -418,7 +418,7 @@
           "status": "PASS",
           "detail": "CTest TestAll100PillarsIndustrial in /home/kami/sentinel-century-pillars/build",
           "rc": 0,
-          "elapsed_ms": 65.29,
+          "elapsed_ms": 65.13,
           "stdout_tail": "Test project /home/kami/sentinel-century-pillars/build\n    Start 7: TestAll100PillarsIndustrial\n1/1 Test #7: TestAll100PillarsIndustrial ......   Passed    0.06 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.06 sec"
         },
         {
@@ -426,7 +426,7 @@
           "status": "PASS",
           "detail": "teardown 84_intercontinental_multi_utility_grid",
           "rc": 0,
-          "elapsed_ms": 20740.18,
+          "elapsed_ms": 20824.78,
           "stdout_tail": "[*] Dismantling scenario project: matrix_84_intercontinental_multi_utility_grid...\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' dismantled successfully.\u001b[0m"
         }
       ]
@@ -443,28 +443,28 @@
           "status": "PASS",
           "detail": "launched 85_geothermal_microgrid_fault_storm",
           "rc": 0,
-          "elapsed_ms": 6438.91,
+          "elapsed_ms": 6640.89,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 85_geothermal_microgrid_fault_storm                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/85_geothermal_microgrid_fault_storm/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/85_geothermal_microgrid_fault_storm/docker-compose.85_geothermal_microgrid_fault_storm.yml\n\n\u001b[1;32m[+] Scenario '85_geothermal_microgrid_fault_storm' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 86.83,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.065 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.087 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 5.865 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.567 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"236ed7bf9805ed1d89ee2a4770c767a323c7799c302c7db91dd82dbd52981675\"\n}"
+          "elapsed_ms": 86.18,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.736 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.296 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.212 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.737 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"7bf0c6c157de0498f45e042ba6323b79fa436d5311e6e5d271377853e5eb3a4f\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 28.6,
+          "elapsed_ms": 29.08,
           "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
         },
         {
@@ -472,14 +472,14 @@
           "status": "PASS",
           "detail": "ThreatCorrelator classify_frontier_f2 present in mounted sentinel",
           "rc": 0,
-          "elapsed_ms": 28.24
+          "elapsed_ms": 28.23
         },
         {
           "name": "ctest:TestThreatCorrelatorFrontier",
           "status": "PASS",
           "detail": "CTest TestThreatCorrelatorFrontier in /home/kami/blackbox-sentinel/build",
           "rc": 0,
-          "elapsed_ms": 8.65,
+          "elapsed_ms": 8.49,
           "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 5: TestThreatCorrelatorFrontier\n1/1 Test #5: TestThreatCorrelatorFrontier .....   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec"
         },
         {
@@ -487,7 +487,7 @@
           "status": "PASS",
           "detail": "teardown 85_geothermal_microgrid_fault_storm",
           "rc": 0,
-          "elapsed_ms": 20744.83,
+          "elapsed_ms": 20815.24,
           "stdout_tail": "[*] Dismantling scenario project: matrix_85_geothermal_microgrid_fault_storm...\n\u001b[1;32m[+] Scenario '85_geothermal_microgrid_fault_storm' dismantled successfully.\u001b[0m"
         }
       ]
@@ -504,28 +504,28 @@
           "status": "PASS",
           "detail": "launched 86_telecom_ransom_worm_active_honeynet",
           "rc": 0,
-          "elapsed_ms": 6583.26,
+          "elapsed_ms": 6561.29,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 86_telecom_ransom_worm_active_honeynet                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/86_telecom_ransom_worm_active_honeynet/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/86_telecom_ransom_worm_active_honeynet/docker-compose.86_telecom_ransom_worm_active_honeynet.yml\n\n\u001b[1;32m[+] Scenario '86_telecom_ransom_worm_active_honeynet' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 117.91,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.586 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.264 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.241 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"3137e311aff5fe6d7bb000ee7cfa2edc4f432c59ec9d5abde04c0c53cd45bf5c\"\n}"
+          "elapsed_ms": 85.27,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.250 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.087 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.262 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.240 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"4006bd24c257d53e92c3707cb489050b52e3d6fd398751a2c30cde0d864f856a\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: net_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 28.43,
+          "elapsed_ms": 28.3,
           "stdout_tail": "net_guard_dissector_plugin.so"
         },
         {
@@ -533,14 +533,14 @@
           "status": "PASS",
           "detail": "live_sbom.o visible inside edge-01",
           "rc": 0,
-          "elapsed_ms": 25.61
+          "elapsed_ms": 28.35
         },
         {
           "name": "ctest:TestEbpfVaccineF15",
           "status": "PASS",
           "detail": "CTest TestEbpfVaccineF15 in /home/kami/blackbox-sentinel/build",
           "rc": 0,
-          "elapsed_ms": 9.2,
+          "elapsed_ms": 9.87,
           "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 1: TestEbpfVaccineF15\n1/1 Test #1: TestEbpfVaccineF15 ...............   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec"
         },
         {
@@ -548,7 +548,7 @@
           "status": "PASS",
           "detail": "CTest TestActiveDeceptionC6 in /home/kami/blackbox-sentinel/build",
           "rc": 0,
-          "elapsed_ms": 9.25,
+          "elapsed_ms": 9.83,
           "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 2: TestActiveDeceptionC6\n1/1 Test #2: TestActiveDeceptionC6 ............   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec"
         },
         {
@@ -556,15 +556,15 @@
           "status": "PASS",
           "detail": "CTest TestB1B6Offline in /home/kami/blackbox-sentinel/build",
           "rc": 0,
-          "elapsed_ms": 9.31,
-          "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 3: TestB1B6Offline\n1/1 Test #3: TestB1B6Offline ..................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec"
+          "elapsed_ms": 10.88,
+          "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 3: TestB1B6Offline\n1/1 Test #3: TestB1B6Offline ..................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 86_telecom_ransom_worm_active_honeynet",
           "rc": 0,
-          "elapsed_ms": 20800.18,
+          "elapsed_ms": 20794.34,
           "stdout_tail": "[*] Dismantling scenario project: matrix_86_telecom_ransom_worm_active_honeynet...\n\u001b[1;32m[+] Scenario '86_telecom_ransom_worm_active_honeynet' dismantled successfully.\u001b[0m"
         }
       ]
@@ -581,28 +581,28 @@
           "status": "PASS",
           "detail": "launched 87_lng_liquefaction_compressor_safety",
           "rc": 0,
-          "elapsed_ms": 6575.93,
+          "elapsed_ms": 6487.67,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 87_lng_liquefaction_compressor_safety                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/87_lng_liquefaction_compressor_safety/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/87_lng_liquefaction_compressor_safety/docker-compose.87_lng_liquefaction_compressor_safety.yml\n\n\u001b[1;32m[+] Scenario '87_lng_liquefaction_compressor_safety' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=1 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 120.12,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.389 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.088 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.471 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.037 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"8a34a6f3a61435a3f2fa2d4a8f654add68d8eca8d5fc32750b0b9556cffff216\"\n}"
+          "elapsed_ms": 87.81,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.385 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.088 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.396 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.047 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.737 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"e8c8462f871dc12a9e2d252f7610d14e11b88c66fc7b47326e06a34c137b34fe\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ics_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 25.58,
+          "elapsed_ms": 29.47,
           "stdout_tail": "ics_guard_dissector_plugin.so"
         },
         {
@@ -610,7 +610,7 @@
           "status": "PASS",
           "detail": "aryo-century verify P02",
           "rc": 0,
-          "elapsed_ms": 60.16,
+          "elapsed_ms": 27.71,
           "stdout_tail": "[aryo-century] Wire Pillars (95) : 95 / 95 PASS\n[aryo-century] Frontier F1-F14   : PASS\n[aryo-century] P45Vault          : PASS"
         },
         {
@@ -618,7 +618,7 @@
           "status": "PASS",
           "detail": "CTest TestCenturyDispatchIcs in /home/kami/ics-guard/build",
           "rc": 0,
-          "elapsed_ms": 21.22,
+          "elapsed_ms": 21.15,
           "stdout_tail": "Test project /home/kami/ics-guard/build\n    Start 8: TestCenturyDispatchIcs\n1/1 Test #8: TestCenturyDispatchIcs ...........   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.02 sec"
         },
         {
@@ -626,7 +626,7 @@
           "status": "PASS",
           "detail": "teardown 87_lng_liquefaction_compressor_safety",
           "rc": 0,
-          "elapsed_ms": 20771.93,
+          "elapsed_ms": 20803.95,
           "stdout_tail": "[*] Dismantling scenario project: matrix_87_lng_liquefaction_compressor_safety...\n\u001b[1;32m[+] Scenario '87_lng_liquefaction_compressor_safety' dismantled successfully.\u001b[0m"
         }
       ]
@@ -643,28 +643,28 @@
           "status": "PASS",
           "detail": "launched 88_central_bank_pqc_settlement_mesh",
           "rc": 0,
-          "elapsed_ms": 6576.43,
+          "elapsed_ms": 6605.11,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 88_central_bank_pqc_settlement_mesh                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/88_central_bank_pqc_settlement_mesh/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/88_central_bank_pqc_settlement_mesh/docker-compose.88_central_bank_pqc_settlement_mesh.yml\n\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=3 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 88.46,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.737 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.381 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 7.494 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.223 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.736 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"31cdb7732152c1ab783a2b0dbb87baa2d2e9c4d78f3715e2455dbaa370c2c3fe\"\n}"
+          "elapsed_ms": 86.23,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.561 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.088 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.415 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.228 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 5.089 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"e797ae75051d63df5dc99f7645cbd3a1f61da5da404151deead6d43a45263cce\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: net_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 27.44,
+          "elapsed_ms": 28.3,
           "stdout_tail": "net_guard_dissector_plugin.so"
         },
         {
@@ -672,7 +672,7 @@
           "status": "PASS",
           "detail": "OpenSSL KEM check inside matrix-nexus",
           "rc": 0,
-          "elapsed_ms": 27.3,
+          "elapsed_ms": 28.48,
           "stdout_tail": "{ 1.2.840.113549.1.1.1, 2.5.8.1.1, RSA, rsaEncryption } @ default\n  { 1.2.840.10045.2.1, EC, id-ecPublicKey } @ default\n  { 1.3.101.110, X25519 } @ default\n  { 1.3.101.111, X448 } @ default\n  { 2.16.840.1.101.3.4.4.1, id-alg-ml-kem-512, ML-KEM-512, MLKEM512 } @ default\n  { 2.16.840.1.101.3.4.4.2, id-alg-ml-kem-768, ML-KEM-768, MLKEM768 } @ default\n  { 2.16.840.1.101.3.4.4.3, id-alg-ml-kem-1024, ML-KEM-1024, MLKEM1024 } @ default\n  X25519MLKEM768 @ default\n  X448MLKEM1024 @ default\n  SecP256r1MLKEM768 @ default\n  SecP384r1MLKEM1024 @ default\n  curveSM2MLKEM768 @ default"
         },
         {
@@ -680,22 +680,22 @@
           "status": "PASS",
           "detail": "P04 ML-DSA-65 attestation present in mounted sentinel-nexus",
           "rc": 0,
-          "elapsed_ms": 26.88
+          "elapsed_ms": 28.41
         },
         {
           "name": "ctest:TestHybridPqcP04",
           "status": "PASS",
           "detail": "CTest TestHybridPqcP04 in /home/kami/sentinel-nexus/build",
           "rc": 0,
-          "elapsed_ms": 11.39,
-          "stdout_tail": "Test project /home/kami/sentinel-nexus/build\n    Start 3: TestHybridPqcP04\n1/1 Test #3: TestHybridPqcP04 .................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
+          "elapsed_ms": 11.45,
+          "stdout_tail": "Test project /home/kami/sentinel-nexus/build\n    Start 3: TestHybridPqcP04\n1/1 Test #3: TestHybridPqcP04 .................   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
           "name": "scenario_down",
           "status": "PASS",
           "detail": "teardown 88_central_bank_pqc_settlement_mesh",
           "rc": 0,
-          "elapsed_ms": 20766.86,
+          "elapsed_ms": 20729.19,
           "stdout_tail": "[*] Dismantling scenario project: matrix_88_central_bank_pqc_settlement_mesh...\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' dismantled successfully.\u001b[0m"
         }
       ]
@@ -712,48 +712,74 @@
           "status": "PASS",
           "detail": "launched 89_grid_blackstart_shamir_key_vault",
           "rc": 0,
-          "elapsed_ms": 6597.8,
+          "elapsed_ms": 6585.09,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 89_grid_blackstart_shamir_key_vault                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/89_grid_blackstart_shamir_key_vault/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/89_grid_blackstart_shamir_key_vault/docker-compose.89_grid_blackstart_shamir_key_vault.yml\n\n\u001b[1;32m[+] Scenario '89_grid_blackstart_shamir_key_vault' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=1 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 92.4,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.717 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.263 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.133 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.562 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"e786dbe5b385899824001296e4b8d7fd5f3e23046be039a76336a01d2504090e\"\n}"
+          "elapsed_ms": 85.19,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.231 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.121 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.263 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.395 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.386 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"a0cc9fd1bc6cdfb84d2dcb6cd2c9e52283ad2b72c5f869b85ee074656a7464f3\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 32.32,
+          "elapsed_ms": 30.33,
           "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
         },
         {
-          "name": "shamir_vault_binary_live",
+          "name": "shamir_split_2of3",
           "status": "PASS",
-          "detail": "sentinel-shamir-vault executable inside edge-01",
-          "rc": 1,
-          "elapsed_ms": 48.65
+          "detail": "split 2-of-3 inside edge-01",
+          "rc": 0,
+          "elapsed_ms": 31.36,
+          "stdout_tail": "[OK] Wrote shard: /tmp/p45_probe_1798110598157/root.s1.pshard\n[OK] Wrote shard: /tmp/p45_probe_1798110598157/root.s2.pshard\n[OK] Wrote shard: /tmp/p45_probe_1798110598157/root.s3.pshard"
         },
         {
-          "name": "slab_1byte_tamper_digest_diff",
+          "name": "shamir_reconstruct_s1_s3_exact",
           "status": "PASS",
-          "detail": "orig=a15dc451a99d tampered=2dd5915c2ffd"
+          "detail": "reconstruct rc=0 byte_exact=True",
+          "rc": 0,
+          "elapsed_ms": 30.79,
+          "stdout_tail": "[OK] Authenticated reconstruction complete: /tmp/p45_probe_1798110598157/out_ok.bin (62 bytes)"
+        },
+        {
+          "name": "shamir_duplicate_shard_rejected",
+          "status": "PASS",
+          "detail": "duplicate s1+s1 rc=1 (expected non-zero)",
+          "rc": 1,
+          "elapsed_ms": 29.32
+        },
+        {
+          "name": "shamir_1byte_tamper_rejected",
+          "status": "PASS",
+          "detail": "tampered s2 rc=1 (expected non-zero)",
+          "rc": 1,
+          "elapsed_ms": 27.92
+        },
+        {
+          "name": "shamir_zeroize_secret",
+          "status": "PASS",
+          "detail": "zeroize secret.bin inside edge-01",
+          "rc": 0,
+          "elapsed_ms": 27.89,
+          "stdout_tail": "[OK] Zeroized file contents: /tmp/p45_probe_1798110598157/secret.bin"
         },
         {
           "name": "ctest:TestAll100PillarsIndustrial",
           "status": "PASS",
           "detail": "CTest TestAll100PillarsIndustrial in /home/kami/sentinel-century-pillars/build",
           "rc": 0,
-          "elapsed_ms": 66.24,
+          "elapsed_ms": 66.41,
           "stdout_tail": "Test project /home/kami/sentinel-century-pillars/build\n    Start 7: TestAll100PillarsIndustrial\n1/1 Test #7: TestAll100PillarsIndustrial ......   Passed    0.06 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.06 sec"
         },
         {
@@ -761,7 +787,7 @@
           "status": "PASS",
           "detail": "teardown 89_grid_blackstart_shamir_key_vault",
           "rc": 0,
-          "elapsed_ms": 20780.39,
+          "elapsed_ms": 20847.09,
           "stdout_tail": "[*] Dismantling scenario project: matrix_89_grid_blackstart_shamir_key_vault...\n\u001b[1;32m[+] Scenario '89_grid_blackstart_shamir_key_vault' dismantled successfully.\u001b[0m"
         }
       ]
@@ -778,28 +804,28 @@
           "status": "PASS",
           "detail": "launched 90_pharma_cleanroom_ai_copilot_soc",
           "rc": 0,
-          "elapsed_ms": 6470.07,
+          "elapsed_ms": 6636.87,
           "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 90_pharma_cleanroom_ai_copilot_soc                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/90_pharma_cleanroom_ai_copilot_soc/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/90_pharma_cleanroom_ai_copilot_soc/docker-compose.90_pharma_cleanroom_ai_copilot_soc.yml\n\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' is LIVE across custom networks & volumes!\u001b[0m\n\u001b[1;36m================================================================================\u001b[0m"
         },
         {
           "name": "nexus_health_and_registration",
           "status": "PASS",
-          "detail": "nodes=1 (registered)"
+          "detail": "nodes=3 (quorum>=3 registered)"
         },
         {
           "name": "in_container_century_audit_all",
           "status": "PASS",
           "detail": "5-cartridge Option A audit-all passed inside edge-01",
           "rc": 0,
-          "elapsed_ms": 89.77,
-          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.386 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.088 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 5.266 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.387 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.761 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"01b9b7af27889cef2a8714fca3c23f7dc059b00b3c6b0e9f3a3983bf2b56c7d2\"\n}"
+          "elapsed_ms": 91.68,
+          "stdout_tail": "  \"native_pillars\": [\"P01\", \"P02\", \"P03\", \"P04\", \"P45\"],\n  \"core_wire_passed\": 10,\n  \"core_wire_expected\": 10,\n  \"flagship_live_passed\": 85,\n  \"flagship_live_expected\": 85,\n  \"frontier_f1_f14_pass\": true,\n  \"p45_vault_pass\": true,\n  \"cartridges\": {\n    \"ics-guard\": { \"passed\": 17, \"mean_ns\": 4.800 },\n    \"ccsds-guard\": { \"passed\": 26, \"mean_ns\": 5.178 },\n    \"net-guard\": { \"passed\": 14, \"mean_ns\": 7.377 },\n    \"motion-guard\": { \"passed\": 14, \"mean_ns\": 4.211 },\n    \"vision-guard\": { \"passed\": 14, \"mean_ns\": 4.736 }\n  },\n  \"honest_gaps\": {\n    \"missing_local_solvers\": [\"Z3\", \"dReal\", \"Lean 4\", \"zk-STARK prover\"],\n    \"missing_local_hardware\": [\"BlueField-3/IPU\", \"TDX/SEV-SNP\", \"QKD-014\", \"physical plants\"]\n  },\n  \"sha256\": \"4fac0772f27bb5f1d6ed9ffba4581635ee6e65b32a6aadabbe86d928c2c3c923\"\n}"
         },
         {
           "name": "plugins_d_mounted",
           "status": "PASS",
           "detail": "mounted plugins: ccsds_guard_dissector_plugin.so, ics_guard_dissector_plugin.so, motion_guard_dissector_plugin.so, net_guard_dissector_plugin.so, vision_guard_dissector_plugin.so",
           "rc": 0,
-          "elapsed_ms": 32.07,
+          "elapsed_ms": 30.2,
           "stdout_tail": "ccsds_guard_dissector_plugin.so\nics_guard_dissector_plugin.so\nmotion_guard_dissector_plugin.so\nnet_guard_dissector_plugin.so\nvision_guard_dissector_plugin.so"
         },
         {
@@ -807,7 +833,12 @@
           "status": "PASS",
           "detail": "705M offline model.onnx mounted :ro inside edge-01",
           "rc": 0,
-          "elapsed_ms": 30.13
+          "elapsed_ms": 31.11
+        },
+        {
+          "name": "nexus_static_index_200",
+          "status": "PASS",
+          "detail": "GET / -> HTTP 200 Content-Type=text/html; charset=utf-8 bytes=93425"
         },
         {
           "name": "nexus_cwe22_raw_dotdot",
@@ -834,14 +865,14 @@
           "status": "PASS",
           "detail": "Wave 3-4 posix_spawnp verified in mounted sentinel-nexus",
           "rc": 0,
-          "elapsed_ms": 31.12
+          "elapsed_ms": 29.51
         },
         {
           "name": "ctest:TestB1B6Offline",
           "status": "PASS",
           "detail": "CTest TestB1B6Offline in /home/kami/blackbox-sentinel/build",
           "rc": 0,
-          "elapsed_ms": 11.43,
+          "elapsed_ms": 11.76,
           "stdout_tail": "Test project /home/kami/blackbox-sentinel/build\n    Start 3: TestB1B6Offline\n1/1 Test #3: TestB1B6Offline ..................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec"
         },
         {
@@ -849,7 +880,7 @@
           "status": "PASS",
           "detail": "teardown 90_pharma_cleanroom_ai_copilot_soc",
           "rc": 0,
-          "elapsed_ms": 20841.42,
+          "elapsed_ms": 20805.27,
           "stdout_tail": "[*] Dismantling scenario project: matrix_90_pharma_cleanroom_ai_copilot_soc...\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' dismantled successfully.\u001b[0m"
         }
       ]
