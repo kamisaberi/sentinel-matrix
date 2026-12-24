@@ -1,166 +1,298 @@
 {
   "suite": "sentinel-matrix-option-a-docker-79-90",
-  "timestamp_utc": "2026-12-24T09:03:24Z",
+  "timestamp_utc": "2026-12-24T09:06:02Z",
   "summary": {
     "total": 12,
     "pass": 0,
-    "fail": 0,
-    "dry_run": 12
+    "fail": 12,
+    "dry_run": 0
   },
   "results": [
     {
       "slug": "79_hvdc_converter_station_grid_guard",
       "profile": "ics_century",
-      "maturity_tier": "L2+RK4",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 703.5,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 79_hvdc_converter_station_grid_guard                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/79_hvdc_converter_station_grid_guard/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/79_hvdc_converter_station_grid_guard/docker-compose.79_hvdc_converter_station_grid_guard.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (4585e7c1e8614a2ec4982468e0beeeceb9a32b7b917fd45bf0e0d2eb2760bf28): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 79_hvdc_converter_station_grid_guard",
+          "rc": 0,
+          "elapsed_ms": 10413.33,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_79_hvdc_converter_station_grid_guard...\n\u001b[1;32m[+] Scenario '79_hvdc_converter_station_grid_guard' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "80_leo_cislunar_relay_constellation",
       "profile": "ccsds_century",
-      "maturity_tier": "L2+RK4",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 732.66,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 80_leo_cislunar_relay_constellation                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/80_leo_cislunar_relay_constellation/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/80_leo_cislunar_relay_constellation/docker-compose.80_leo_cislunar_relay_constellation.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (cab3834588ad28d0d3ce2850e0c1b17785bb29f760a119ac80b14d15208598e4): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 80_leo_cislunar_relay_constellation",
+          "rc": 0,
+          "elapsed_ms": 10441.41,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_80_leo_cislunar_relay_constellation...\n\u001b[1;32m[+] Scenario '80_leo_cislunar_relay_constellation' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "81_sovereign_ixp_5g_core_backbone",
       "profile": "net_century_xdp",
-      "maturity_tier": "L2+RK4",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 696.41,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 81_sovereign_ixp_5g_core_backbone                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/81_sovereign_ixp_5g_core_backbone/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/81_sovereign_ixp_5g_core_backbone/docker-compose.81_sovereign_ixp_5g_core_backbone.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (3afb26fe0e574c14688802c861f4419bd35fc6c49ae5fb0ee9ca70f7e63fd01c): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 81_sovereign_ixp_5g_core_backbone",
+          "rc": 0,
+          "elapsed_ms": 10437.45,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_81_sovereign_ixp_5g_core_backbone...\n\u001b[1;32m[+] Scenario '81_sovereign_ixp_5g_core_backbone' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "82_autonomous_port_gantry_agv_fleet",
       "profile": "motion_century",
-      "maturity_tier": "L2+RK4",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 711.31,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 82_autonomous_port_gantry_agv_fleet                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/82_autonomous_port_gantry_agv_fleet/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/82_autonomous_port_gantry_agv_fleet/docker-compose.82_autonomous_port_gantry_agv_fleet.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (dd27515c0501d4a0118a3bd0e78a6eb26f278aa2fe79dc224021d0b461bf4fb8): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 82_autonomous_port_gantry_agv_fleet",
+          "rc": 0,
+          "elapsed_ms": 10442.08,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_82_autonomous_port_gantry_agv_fleet...\n\u001b[1;32m[+] Scenario '82_autonomous_port_gantry_agv_fleet' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "83_semiconductor_euv_fab_wafer_inspect",
       "profile": "vision_century",
-      "maturity_tier": "L2+RK4",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 693.27,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 83_semiconductor_euv_fab_wafer_inspect                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/83_semiconductor_euv_fab_wafer_inspect/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/83_semiconductor_euv_fab_wafer_inspect/docker-compose.83_semiconductor_euv_fab_wafer_inspect.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (56599d9b094264d927c0571a9dfdb4b6b0ae5f55d42c7ccf34e136135a642bbe): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 83_semiconductor_euv_fab_wafer_inspect",
+          "rc": 0,
+          "elapsed_ms": 10417.34,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_83_semiconductor_euv_fab_wafer_inspect...\n\u001b[1;32m[+] Scenario '83_semiconductor_euv_fab_wafer_inspect' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "84_intercontinental_multi_utility_grid",
       "profile": "all_five_cart_veto",
-      "maturity_tier": "L2+RK4",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 703.04,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 84_intercontinental_multi_utility_grid                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/84_intercontinental_multi_utility_grid/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/84_intercontinental_multi_utility_grid/docker-compose.84_intercontinental_multi_utility_grid.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (bd5460404e48493d5d7c405979cf7f9fade3677f279fb6458726e31ee4e53bfb): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 84_intercontinental_multi_utility_grid",
+          "rc": 0,
+          "elapsed_ms": 10445.39,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_84_intercontinental_multi_utility_grid...\n\u001b[1;32m[+] Scenario '84_intercontinental_multi_utility_grid' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "85_geothermal_microgrid_fault_storm",
       "profile": "frontier_f1_f14",
-      "maturity_tier": "L2",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 691.92,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 85_geothermal_microgrid_fault_storm                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/85_geothermal_microgrid_fault_storm/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/85_geothermal_microgrid_fault_storm/docker-compose.85_geothermal_microgrid_fault_storm.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (df24ca2bc8635c600b7fbb3e026e25b20cc8b3cfc42393218d533beef09c1899): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 85_geothermal_microgrid_fault_storm",
+          "rc": 0,
+          "elapsed_ms": 10445.57,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_85_geothermal_microgrid_fault_storm...\n\u001b[1;32m[+] Scenario '85_geothermal_microgrid_fault_storm' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "86_telecom_ransom_worm_active_honeynet",
       "profile": "vaccine_deception",
-      "maturity_tier": "L2",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 709.41,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 86_telecom_ransom_worm_active_honeynet                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/86_telecom_ransom_worm_active_honeynet/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/86_telecom_ransom_worm_active_honeynet/docker-compose.86_telecom_ransom_worm_active_honeynet.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (b439331b9b9053d77fd02512c77466b6c1bab7f0ed551c679463c76e929e7cdc): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 86_telecom_ransom_worm_active_honeynet",
+          "rc": 0,
+          "elapsed_ms": 10437.1,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_86_telecom_ransom_worm_active_honeynet...\n\u001b[1;32m[+] Scenario '86_telecom_ransom_worm_active_honeynet' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "87_lng_liquefaction_compressor_safety",
       "profile": "p02_cbf_envelope",
-      "maturity_tier": "L2",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 470.44,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 87_lng_liquefaction_compressor_safety                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/87_lng_liquefaction_compressor_safety/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/87_lng_liquefaction_compressor_safety/docker-compose.87_lng_liquefaction_compressor_safety.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (062ef11d0e54dfebc2764c8e7cd5ca91c7802b7f14d0b5a18f4331048165e3e5): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 87_lng_liquefaction_compressor_safety",
+          "rc": 0,
+          "elapsed_ms": 10350.18,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_87_lng_liquefaction_compressor_safety...\n\u001b[1;32m[+] Scenario '87_lng_liquefaction_compressor_safety' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "88_central_bank_pqc_settlement_mesh",
       "profile": "p04_pqc_nexus",
-      "maturity_tier": "L2",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 695.39,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 88_central_bank_pqc_settlement_mesh                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/88_central_bank_pqc_settlement_mesh/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/88_central_bank_pqc_settlement_mesh/docker-compose.88_central_bank_pqc_settlement_mesh.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (20e1ef3052dc52397b40b4640d26db564d693920c5525fbf3c07f9d8f1044fe4): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 88_central_bank_pqc_settlement_mesh",
+          "rc": 0,
+          "elapsed_ms": 10440.07,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_88_central_bank_pqc_settlement_mesh...\n\u001b[1;32m[+] Scenario '88_central_bank_pqc_settlement_mesh' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "89_grid_blackstart_shamir_key_vault",
       "profile": "p45_shamir_slab",
-      "maturity_tier": "L2",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 372.75,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 89_grid_blackstart_shamir_key_vault                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/89_grid_blackstart_shamir_key_vault/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/89_grid_blackstart_shamir_key_vault/docker-compose.89_grid_blackstart_shamir_key_vault.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "-nexus \n Container matrix-device-02-89_grid_blackstart_shamir_key_vault interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (ea9e84c3949424ccd6f28d6011e3fbc2b63dd1d39a58387f791a267bfa97b5b2): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 89_grid_blackstart_shamir_key_vault",
+          "rc": 0,
+          "elapsed_ms": 235.87,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_89_grid_blackstart_shamir_key_vault...\n\u001b[1;32m[+] Scenario '89_grid_blackstart_shamir_key_vault' dismantled successfully.\u001b[0m"
         }
       ]
     },
     {
       "slug": "90_pharma_cleanroom_ai_copilot_soc",
       "profile": "offline_trism_secdebt",
-      "maturity_tier": "L2/L3",
-      "status": "DRY_RUN",
+      "status": "FAIL",
       "checks": [
         {
-          "name": "dry_run",
-          "status": "SKIP",
-          "detail": "dry-run requested; containers not launched"
+          "name": "scenario_up",
+          "status": "FAIL",
+          "detail": "scenario_engine.py load failed",
+          "rc": 1,
+          "elapsed_ms": 697.34,
+          "stdout_tail": "\u001b[1;36m================================================================================\u001b[0m\n\u001b[1;37m        LAUNCHING SOVEREIGN SCENARIO: 90_pharma_cleanroom_ai_copilot_soc                           \u001b[0m\n\u001b[1;36m================================================================================\u001b[0m\n[*] Resolved Topology : /home/kami/.sentinel/scenarios/catalog/90_pharma_cleanroom_ai_copilot_soc/scenario.yaml\n[*] SSFS Manifest     : /home/kami/.sentinel/scenarios/workspaces/90_pharma_cleanroom_ai_copilot_soc/docker-compose.90_pharma_cleanroom_ai_copilot_soc.yml\n\u001b[1;31m[-] Launch failed with code 1\u001b[0m",
+          "stderr_tail": "ot started: condition \"service_healthy\" of service \"nexus\" not reached: interrupted by the failure of Container matrix-nexus \nError response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint matrix-nexus (a0638c4212fcf8c8e90aaa53f5ee71c494c0122fd3525b16e9d804b6ede70548): failed to bind host port 0.0.0.0:50051/tcp: address already in use"
+        },
+        {
+          "name": "scenario_down",
+          "status": "PASS",
+          "detail": "teardown 90_pharma_cleanroom_ai_copilot_soc",
+          "rc": 0,
+          "elapsed_ms": 10459.1,
+          "stdout_tail": "[*] Dismantling scenario project: matrix_90_pharma_cleanroom_ai_copilot_soc...\n\u001b[1;32m[+] Scenario '90_pharma_cleanroom_ai_copilot_soc' dismantled successfully.\u001b[0m"
         }
       ]
     }
